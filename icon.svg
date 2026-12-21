@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Om Medical Store">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="48" y="24" width="32" height="80" rx="10" fill="#ffffff"/>
+  <rect x="24" y="48" width="80" height="32" rx="10" fill="#ffffff"/>
+  <circle cx="64" cy="64" r="10" fill="#0d9488"/>
+</svg>
